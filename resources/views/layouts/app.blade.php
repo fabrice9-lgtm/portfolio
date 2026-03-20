@@ -79,8 +79,8 @@
                     <img src="https://cdn.simpleicons.org/github/white" alt="GitHub" class="w-7 h-7">
                 </a>
 
-                <a href="https://linkedin.com/in/ton-pseudo" target="_blank" class="hover:scale-110 transition-transform">
-                    <img src="https://cdn.simpleicons.org/linkedin/0A66C2" alt="LinkedIn" class="w-7 h-7">
+                <a href="https://www.linkedin.com/in/fabricedev" target="_blank" class="hover:scale-110 transition-transform inline-block"rel="noopener noreferrer">
+                    <img src="https://cdn.simpleicons.org/linkedin/0A66C2?viewbox=auto" alt="LinkedIn Icon" style="width: 28px; height: 28px;"class="block"onerror="this.src='https://img.icons8.com/color/48/linkedin.png'">
                 </a>
 
                 <a href="https://wa.me/22898645873" target="_blank" class="hover:scale-110 transition-transform">
